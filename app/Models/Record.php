@@ -1,0 +1,22 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\SoftDeletes;
+
+class Record extends Model
+{
+    use SoftDeletes;
+
+    protected $fillable = [
+        'pet_id',
+        'category_id',
+        'date',
+        'string_value',
+        'int_value',
+        'decimal_value',
+        'memo',
+        'img_path'
+    ];
+}
